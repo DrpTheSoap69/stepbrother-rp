@@ -3,35 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stepbrother RP</title>
+  <title>Between the Lines - Roleplay</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Stepbrother RP</h1>
-    <nav>
-      <a href="index.html">Gallery</a>
-      <a href="stepbrother.html">Stepbrother</a>
-      <a href="jace.html">Jace</a>
-      <a href="mateo.html">Mateo</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Between the Lines home">
+      <span class="brand-mark">BL</span>
+      <span>Between the Lines</span>
+    </a>
+    <nav class="topnav" aria-label="Primary navigation">
+      <a class="active" href="index.html">Roleplay</a>
+      <a href="#characters">Characters</a>
     </nav>
+    <button class="icon-button" type="button" aria-label="Settings">•••</button>
   </header>
-  <main>
-    <p class="intro">Horny athletic gay stepbrother, and we fuck on the regular. Both gay. Featuring Jace the anthro cheetah cousin and Mateo the hot neighbor swimmer.</p>
-    <div class="gallery">
-      <a href="images/jace-bed.jpg" data-lightbox="gallery"><img src="images/jace-bed.jpg" alt="Jace on the bed"></a>
-      <a href="images/kiss-cheetah.jpg" data-lightbox="gallery"><img src="images/kiss-cheetah.jpg" alt="Kissing with Jace"></a>
-      <a href="images/licking.jpg" data-lightbox="gallery"><img src="images/licking.jpg" alt="Licking Jace"></a>
-      <a href="images/three-way.jpg" data-lightbox="gallery"><img src="images/three-way.jpg" alt="Three way"></a>
-      <a href="images/group-kiss.jpg" data-lightbox="gallery"><img src="images/group-kiss.jpg" alt="Group kiss"></a>
-      <a href="images/locker.jpg" data-lightbox="gallery"><img src="images/locker.jpg" alt="Locker room"></a>
-      <a href="images/jace-bed2.jpg" data-lightbox="gallery"><img src="images/jace-bed2.jpg" alt="Jace bed 2"></a>
-      <a href="images/jace-savanna.jpg" data-lightbox="gallery"><img src="images/jace-savanna.jpg" alt="Jace savanna"></a>
-    </div>
+
+  <main class="app-shell">
+    <aside class="character-panel" id="characters">
+      <div class="panel-heading">
+        <div>
+          <span class="eyebrow">Choose a character</span>
+          <h1>Who's in the story?</h1>
+        </div>
+        <button class="add-button" type="button" aria-label="Create character">+</button>
+      </div>
+
+      <div class="character-list" role="list">
+        <button class="character-card active" type="button" data-character="stepbrother" role="listitem">
+          <span class="avatar avatar-step">A</span>
+          <span class="character-info"><strong>Alex</strong><small>Stepbrother · 21 · Athlete</small></span>
+          <span class="status-dot" aria-label="Online"></span>
+        </button>
+        <button class="character-card" type="button" data-character="jace" role="listitem">
+          <span class="avatar avatar-jace">J</span>
+          <span class="character-info"><strong>Jace</strong><small>Cheetah cousin · 22 · Energetic</small></span>
+          <span class="status-dot" aria-label="Online"></span>
+        </button>
+        <button class="character-card" type="button" data-character="mateo" role="listitem">
+          <span class="avatar avatar-mateo">M</span>
+          <span class="character-info"><strong>Mateo</strong><small>Neighbor · 20 · Swimmer</small></span>
+          <span class="status-dot" aria-label="Online"></span>
+        </button>
+      </div>
+    </aside>
+
+    <section class="chat-panel" aria-label="Roleplay chat">
+      <div class="chat-header">
+        <span class="avatar avatar-step" id="chat-avatar">A</span>
+        <div class="chat-person">
+          <strong id="chat-name">Alex</strong>
+          <span id="chat-status">Online · Athletic, confident, protective</span>
+        </div>
+        <button class="icon-button" type="button" aria-label="More options">•••</button>
+      </div>
+
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="date-divider"><span>Today</span></div>
+        <article class="message incoming">
+          <span class="avatar avatar-step">A</span>
+          <div>
+            <div class="message-meta"><strong>Alex</strong><time>8:42 PM</time></div>
+            <p id="opening-message">You caught me after practice, towel around my shoulders and an easy grin on my face. "Hey, come in," I say, glancing toward the empty house. "We finally have the place to ourselves."</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="composer-wrap">
+        <div class="suggestion-row" id="suggestions" aria-label="Suggested replies">
+          <button type="button" data-message="Ask what the plan is for the evening.">Make a plan</button>
+          <button type="button" data-message="Tease them about their exhausting day.">Start teasing</button>
+        </div>
+        <form class="composer" id="composer">
+          <label class="sr-only" for="message-input">Write a roleplay message</label>
+          <textarea id="message-input" rows="1" placeholder="Write your next line..."></textarea>
+          <button class="send-button" type="submit" aria-label="Send message">↑</button>
+        </form>
+      </div>
+    </section>
+
+    <aside class="story-panel">
+      <div class="story-heading">
+        <span class="eyebrow">Active scene</span>
+        <button class="icon-button" type="button" aria-label="Scene options">•••</button>
+      </div>
+      <h2 id="scene-title">A quiet night at home</h2>
+      <p id="scene-description">The house is quiet after a long training day. Alex is relaxed, talkative, and waiting for you to decide where the evening goes.</p>
+
+      <div class="scene-details">
+        <div><span>Place</span><strong id="scene-place">Living room</strong></div>
+        <div><span>Mood</span><strong id="scene-mood">Warm &amp; playful</strong></div>
+      </div>
+
+      <div class="memory-card">
+        <div class="memory-title"><strong>Scene notes</strong><span>3</span></div>
+        <ul id="scene-notes">
+          <li>Alex just finished practice</li>
+          <li>The house is empty tonight</li>
+          <li>There is a movie on the table</li>
+        </ul>
+      </div>
+    </aside>
   </main>
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="">
-  </div>
-  <script src="js/gallery.js"></script>
+
+  <script src="js/app.js"></script>
 </body>
 </html>
